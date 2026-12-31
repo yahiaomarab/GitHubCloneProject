@@ -4,10 +4,10 @@
 
 An ALX Git exercise: clone a repository, add new content and practise branching and merging.
 
-## Features
+## Contents
 
-- Cloning and adding content (`feature.txt`)
-- Branch modification practice
+- `README.md` — this file
+- `feature.txt` — the content added during the exercise
 
 ## Tech Stack
 
@@ -15,12 +15,12 @@ An ALX Git exercise: clone a repository, add new content and practise branching 
 
 ## Getting Started
 
-Documentation-only repository — no app to run.
+Documentation/exercise repository — there is no app to run.
 
 ## Status
 
-ALX Git exercise (2024).
+Archived ALX Git exercise (2024).
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
